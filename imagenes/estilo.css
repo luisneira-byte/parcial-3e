@@ -1,0 +1,77 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    padding: 15px;
+    background: white;
+}
+
+.titulo {
+    margin: 0%;
+    color: #333;
+}
+
+.overlay {
+    background: url(../css/descarga.jpg) no-repeat center center;
+    height: 350px;
+    position: relative;
+}
+
+.hero-container {
+   
+    width: 250px;
+    padding: 40px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.cardss{
+     display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+   
+
+
+.image-cardcontainer {
+    width: 220px;
+    background: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+}
+
+.card-container {
+    padding: 15px;
+    text-align: left;
+    font-size: 100px;
+
+}
+
+.clear {
+    clear: both;
+    padding: 20px;
+    text-align: center;
+}
+
+.ourjournal {
+   text-align: left;
+    padding: 20px;
+}
+.our-journalcontainer {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
